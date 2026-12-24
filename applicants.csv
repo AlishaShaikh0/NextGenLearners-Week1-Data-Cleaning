@@ -1,0 +1,87 @@
+Applicant Name,Email,Phone,Domain Applied,University,Application Date,Status
+Mahnoor Malik,mahnoor.malik1@example.com,030-5614226,Data Science,IBA Karachi,06-05-2026,Under review
+Ali Khan,ali.khan2@example.com, 030 - 4668136 ,data science,Iqra University,2026-10-02,REJECTED
+Mahnoor Butt,mahnoor.butt3@example.com,031-8536477,UIUX,Bahria University,2026-11-24,UNDER REVIEW
+Hira Shah,hira.shah4@example.com,031-6647119,WEB DEV,,2026-08-06,SELECTED
+,hira.ahmed5@example.com,033-9996414,WEB DEV,DHA Suffa University,05-21-2026,SELECTED
+Zara Sheikh,ZARA.SHEIKH6@EXAMPLE.COM,030-4823498,Artificial Intelligence,NED University,2026-06-29,selected
+  Mahnoor Javed  ,mahnoor.javed7@example.com,031-7210606,AI/ML,IBA Karachi,19/10/2026,REJECTED
+Mahnoor Qureshi,mahnoor.qureshi8@example.com,034-5107245,data science,Sir Syed University,06/08/2026,REJECTED
+Sana Ahmed,,031-1538552,Artificial Intelligence,DHA Suffa University,2026-07-08,under review
+Mahnoor Chaudhry,mahnoor.chaudhry10@example.com,033-8698256,DATA SCIENCE,Bahria University,2026-06-05,REJECTED
+Laiba Butt,laiba.butt11@example.com,034-7700828,AI/ML,IBA Karachi,06-05-2026,Selected
+Abdullah Malik,abdullah.malik12@example.com,031-3684052,InfoSec,Habib University,17/05/2026,
+Hira Khan,hira.khan13@example.com,030-5476583,AI & ML,NED University,15/07/2026,Under Review
+Fahad Siddiqui,fahad.siddiqui14@example.com,034-3997281,ui ux,NED University,08/10/2026,Rejected
+Hamza Qureshi,hamza.qureshi15@example.com,034-9897858,Web Development,Habib University,not-a-date,UNDER REVIEW
+Misha Iqbal,misha.iqbal16@example.com,031-1971823,DataScience,Habib University,2026-05-21,Rejected
+Amna Shah,amna.shah17@example.com,031-8973915,UIUX,FAST-NUCES,07-07-2026,Rejected
+Arham Raza,arham.raza18@example.com,032-7693979,ai ml,,10/09/2026,under review
+Hassan Farooq,hassan.farooq19@example.com,030-4860684,UI/UX Design,IBA Karachi,2026-05-02,Rejected
+Hassan Ahmed,hassan.ahmed20@example.com,032 2188789,ui ux,IBA Karachi,07-11-2026,SELECTED
+Ahmed Chaudhry,ahmed.chaudhry21@example.com,031-8935169,InfoSec,IBA Karachi,2026-05-25,rejected
+Daniyal Butt,daniyal.butt22@example.com,033-1908841,Web Development,University of Karachi,08-12-2026,Selected
+Zara Raza,zara.raza23@example.com,034-8526486,data science,DHA Suffa University,16/06/2026,Selected
+  Noor Malik  ,noor.malik24@example.com,030-1247595,webdev,IBA Karachi,12/06/2026,Selected
+Abdullah Mirza,abdullah.mirza25@example.com,030-3762152,CYBER SECURITY,University of Karachi,08/08/2026,selected
+Anaya Chaudhry,anaya.chaudhry26@example.com,031-4185957,AI/ML,IBA Karachi,05-15-2026,REJECTED
+Sana Ahmed,sana.ahmed27@example.com,030-8999183,UI/UX Design,Iqra University,2026-06-10,Rejected
+,hassan.sheikh28@example.com,031-7774229,Web Development,Habib University,07-03-2026,REJECTED
+Hassan Butt,HASSAN.BUTT29@EXAMPLE.COM,034-9770838,Artificial Intelligence,Bahria University,06-22-2026,Rejected
+Hira Mirza,hira.mirza30@example.com,031-6033115,InfoSec,SZABIST,2026-11-09,Under Review
+Hassan Raza,hassan.raza31@example.com,034-5449324,DATA SCIENCE,SZABIST,2026-05-18,Selected
+Noor Iqbal,noor.iqbal32@example.com,034-9874152,web dev,Iqra University,07-16-2026,
+Fatima Malik,fatima.malik33@example.com,034-3607983,Artificial Intelligence,Bahria University,2026-10-02,Rejected
+Taha Siddiqui,taha.siddiqui34@example.com,034-9196204,Artificial Intelligence,University of Karachi,05-24-2026,Selected
+Ayesha Farooq,ayesha.farooq35@example.com,031-5394880,Data Science,Sir Syed University,09-19-2026,Selected
+Hassan Shah,hassan.shah36@example.com,034-1604451,ai ml,Habib University,2026-09-19,Selected
+Bilal Javed,bilal.javed37@example.com,030-7003042,DataScience,IBA Karachi,2026-10-18,SELECTED
+Fahad Shah,fahad.shah38@example.com,031-3726327,DATA SCIENCE,DHA Suffa University,2026-05-07,rejected
+Zain Hussain,zain.hussain39@example.com,032-3670896,web dev,DHA Suffa University,10/05/2026,Under review
+Hamza Iqbal,,031-4740036,Web Development,IBA Karachi,11/08/2026,selected
+Hamza Mirza,hamza.mirza41@example.com,034-6555772,WEB DEV,NED University,2026-07-06,Rejected
+Fatima Butt,fatima.butt42@example.com,032-6262632,cyber security,Habib University,2026-09-08,selected
+Ali Butt,ali.butt43@example.com,0309722815,UI UX DESIGN,IBA Karachi,02/08/2026,UNDER REVIEW
+Taha Malik,taha.malik44@example.com,032-9508103,Artificial Intelligence,DHA Suffa University,23/07/2026,REJECTED
+Ahmed Raza,ahmed.raza45@example.com,033-7361002,Data Science,Habib University,23/09/2026,selected
+Bilal Raza,bilal.raza46@example.com,033-6406444,InfoSec,,08-22-2026,under review
+Taha Sheikh,taha.sheikh47@example.com,032-9647849,UI UX DESIGN,SZABIST,2026-05-24,Rejected
+Zain Raza,zain.raza48@example.com,031-1409790,webdev,IBA Karachi,08-30-2026,Under review
+Misha Raza,misha.raza49@example.com,033-9294272,Cybersecurity,IBA Karachi,06-07-2026,Rejected
+  Amna Butt  ,amna.butt50@example.com,031-3950888,UI/UX Design,Sir Syed University,05-13-2026,Under review
+Ahmed Abbasi,ahmed.abbasi51@example.com,034-6323376,InfoSec,Habib University,11-25-2026,REJECTED
+Noor Qureshi,noor.qureshi52@example.com,033-8550917,AI & ML,IBA Karachi,11/10/2026,REJECTED
+Usman Siddiqui,usman.siddiqui53@example.com,033-2299954,AI/ML,IBA Karachi,not-a-date,Selected
+Ahmed Hussain,ahmed.hussain54@example.com,033-3563646,DataScience,NED University,15/08/2026,selected
+Ali Raza,ali.raza55@example.com,033-7534336,UIUX,University of Karachi,11-12-2026,Selected
+Hamza Iqbal,hamza.iqbal56@example.com,033-8030010,UIUX,Iqra University,11-21-2026,under review
+Hira Butt,hira.butt57@example.com,033-1486955,cyber security,SZABIST,10-19-2026,selected
+Arham Shah,arham.shah58@example.com,034-9961107,Web Development,DHA Suffa University,09-29-2026,Rejected
+Mahnoor Butt,mahnoor.butt59@example.com,031-8746014,data science,University of Karachi,06/07/2026,
+Sana Farooq,sana.farooq60@example.com,033-5668371,Cybersecurity,Bahria University,21/05/2026,UNDER REVIEW
+Usman Sheikh,USMAN.SHEIKH61@EXAMPLE.COM,030-1520596,data science,IBA Karachi,05-06-2026,under review
+Saad Malik,saad.malik62@example.com,034-4656838,Cybersecurity,Bahria University,13/11/2026,under review
+Bilal Malik,bilal.malik63@example.com,034-1430812,ai ml,Habib University,21/10/2026,Selected
+Laiba Hussain,laiba.hussain64@example.com,030-6059717,UI UX DESIGN,NED University,11-20-2026,Under review
+Taha Javed,taha.javed65@example.com,030-9488613,AI & ML,University of Karachi,16/08/2026,UNDER REVIEW
+Mahnoor Abbasi,mahnoor.abbasi66@example.com,031-8306261,DataScience,Iqra University,14/10/2026,rejected
+Daniyal Siddiqui,,032-5118725,webdev,Bahria University,2026-08-24,selected
+Ayesha Chaudhry,ayesha.chaudhry68@example.com,032-4050766,CYBER SECURITY,IBA Karachi,30/07/2026,SELECTED
+Anaya Siddiqui,anaya.siddiqui69@example.com,034-1170307,UIUX,IBA Karachi,2026-05-22,rejected
+Omar Hussain,omar.hussain70@example.com,033-9234615,InfoSec,University of Karachi,24/05/2026,under review
+Bilal Javed,bilal.javed71@example.com,033-9907391,Artificial Intelligence,DHA Suffa University,11-07-2026,SELECTED
+Noor Siddiqui,noor.siddiqui72@example.com,032-5217853,Data Science,NED University,2026-11-01,SELECTED
+Omar Qureshi,omar.qureshi73@example.com,031-4630331,CYBER SECURITY,,11-02-2026,Rejected
+Eman Raza,eman.raza74@example.com,032-4816534,ai ml,FAST-NUCES,2026-07-17,rejected
+Ali Ahmed,ali.ahmed75@example.com,034-5901239,DATA SCIENCE,Sir Syed University,2026-05-27,
+Saad Abbasi,saad.abbasi76@example.com,032-4093109,webdev,Bahria University,2026-08-31,Under review
+Hassan Ahmed,hassan.ahmed77@example.com,031-3503120,UIUX,Bahria University,2026-05-22,under review
+Amna Mirza,amna.mirza78@example.com,033-8427625,AI/ML,,18/08/2026,REJECTED
+Fahad Malik,fahad.malik79@example.com,031-4540415,AI/ML,NED University,2026-06-10,under review
+Ayesha Butt,ayesha.butt80@example.com,033-8883823,Artificial Intelligence,University of Karachi,29/06/2026,REJECTED
+Mahnoor Butt,mahnoor.butt3@example.com,031-8536477,UIUX,Bahria University,2026-11-24,UNDER REVIEW
+Misha Iqbal,misha.iqbal16@example.com,031-1971823,DataScience,Habib University,2026-05-21,Rejected
+Bilal Javed,bilal.javed37@example.com,030-7003042,DataScience,IBA Karachi,2026-10-18,SELECTED
+ Mahnoor Chaudhry ,MAHNOOR.CHAUDHRY10@EXAMPLE.COM,033-8698256,DATA SCIENCE,Bahria University,2026-06-05,REJECTED
+ Taha Siddiqui ,TAHA.SIDDIQUI34@EXAMPLE.COM,034-9196204,Artificial Intelligence,University of Karachi,05-24-2026,Selected
+ Saad Malik ,SAAD.MALIK62@EXAMPLE.COM,034-4656838,Cybersecurity,Bahria University,13/11/2026,under review

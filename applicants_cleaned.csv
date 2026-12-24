@@ -1,0 +1,79 @@
+Applicant Name,Email,Phone,Domain Applied,University,Application Date,Status
+Mahnoor Malik,mahnoor.malik1@example.com,0305614226,Data Science,Iba Karachi,2026-05-06,Under Review
+Ali Khan,ali.khan2@example.com,0304668136,Data Science,Iqra University,2026-10-02,Rejected
+Mahnoor Butt,mahnoor.butt3@example.com,0318536477,UI/UX Design,Bahria University,2026-11-24,Under Review
+Hira Shah,hira.shah4@example.com,0316647119,Web Development,Not Specified,2026-08-06,Selected
+Zara Sheikh,zara.sheikh6@example.com,0304823498,AI/ML,Ned University,2026-06-29,Selected
+Mahnoor Javed,mahnoor.javed7@example.com,0317210606,AI/ML,Iba Karachi,2026-10-19,Rejected
+Mahnoor Qureshi,mahnoor.qureshi8@example.com,0345107245,Data Science,Sir Syed University,2026-08-06,Rejected
+Sana Ahmed,not_provided_8@example.com,0311538552,AI/ML,Dha Suffa University,2026-07-08,Under Review
+Mahnoor Chaudhry,mahnoor.chaudhry10@example.com,0338698256,Data Science,Bahria University,2026-06-05,Rejected
+Laiba Butt,laiba.butt11@example.com,0347700828,AI/ML,Iba Karachi,2026-05-06,Selected
+Abdullah Malik,abdullah.malik12@example.com,0313684052,Cybersecurity,Habib University,2026-05-17,Under Review
+Hira Khan,hira.khan13@example.com,0305476583,AI/ML,Ned University,2026-07-15,Under Review
+Fahad Siddiqui,fahad.siddiqui14@example.com,0343997281,UI/UX Design,Ned University,2026-10-08,Rejected
+Hamza Qureshi,hamza.qureshi15@example.com,0349897858,Web Development,Habib University,,Under Review
+Misha Iqbal,misha.iqbal16@example.com,0311971823,Data Science,Habib University,2026-05-21,Rejected
+Amna Shah,amna.shah17@example.com,0318973915,UI/UX Design,Fast-Nuces,2026-07-07,Rejected
+Arham Raza,arham.raza18@example.com,0327693979,AI/ML,Not Specified,2026-09-10,Under Review
+Hassan Farooq,hassan.farooq19@example.com,0304860684,UI/UX Design,Iba Karachi,2026-05-02,Rejected
+Hassan Ahmed,hassan.ahmed20@example.com,0322188789,UI/UX Design,Iba Karachi,2026-11-07,Selected
+Ahmed Chaudhry,ahmed.chaudhry21@example.com,0318935169,Cybersecurity,Iba Karachi,2026-05-25,Rejected
+Daniyal Butt,daniyal.butt22@example.com,0331908841,Web Development,University Of Karachi,2026-12-08,Selected
+Zara Raza,zara.raza23@example.com,0348526486,Data Science,Dha Suffa University,2026-06-16,Selected
+Noor Malik,noor.malik24@example.com,0301247595,Web Development,Iba Karachi,2026-06-12,Selected
+Abdullah Mirza,abdullah.mirza25@example.com,0303762152,Cybersecurity,University Of Karachi,2026-08-08,Selected
+Anaya Chaudhry,anaya.chaudhry26@example.com,0314185957,AI/ML,Iba Karachi,2026-05-15,Rejected
+Sana Ahmed,sana.ahmed27@example.com,0308999183,UI/UX Design,Iqra University,2026-06-10,Rejected
+Hassan Butt,hassan.butt29@example.com,0349770838,AI/ML,Bahria University,2026-06-22,Rejected
+Hira Mirza,hira.mirza30@example.com,0316033115,Cybersecurity,Szabist,2026-11-09,Under Review
+Hassan Raza,hassan.raza31@example.com,0345449324,Data Science,Szabist,2026-05-18,Selected
+Noor Iqbal,noor.iqbal32@example.com,0349874152,Web Development,Iqra University,2026-07-16,Under Review
+Fatima Malik,fatima.malik33@example.com,0343607983,AI/ML,Bahria University,2026-10-02,Rejected
+Taha Siddiqui,taha.siddiqui34@example.com,0349196204,AI/ML,University Of Karachi,2026-05-24,Selected
+Ayesha Farooq,ayesha.farooq35@example.com,0315394880,Data Science,Sir Syed University,2026-09-19,Selected
+Hassan Shah,hassan.shah36@example.com,0341604451,AI/ML,Habib University,2026-09-19,Selected
+Bilal Javed,bilal.javed37@example.com,0307003042,Data Science,Iba Karachi,2026-10-18,Selected
+Fahad Shah,fahad.shah38@example.com,0313726327,Data Science,Dha Suffa University,2026-05-07,Rejected
+Zain Hussain,zain.hussain39@example.com,0323670896,Web Development,Dha Suffa University,2026-05-10,Under Review
+Hamza Iqbal,not_provided_39@example.com,0314740036,Web Development,Iba Karachi,2026-08-11,Selected
+Hamza Mirza,hamza.mirza41@example.com,0346555772,Web Development,Ned University,2026-07-06,Rejected
+Fatima Butt,fatima.butt42@example.com,0326262632,Cybersecurity,Habib University,2026-09-08,Selected
+Ali Butt,ali.butt43@example.com,0309722815,UI/UX Design,Iba Karachi,2026-08-02,Under Review
+Taha Malik,taha.malik44@example.com,0329508103,AI/ML,Dha Suffa University,2026-07-23,Rejected
+Ahmed Raza,ahmed.raza45@example.com,0337361002,Data Science,Habib University,2026-09-23,Selected
+Bilal Raza,bilal.raza46@example.com,0336406444,Cybersecurity,Not Specified,2026-08-22,Under Review
+Taha Sheikh,taha.sheikh47@example.com,0329647849,UI/UX Design,Szabist,2026-05-24,Rejected
+Zain Raza,zain.raza48@example.com,0311409790,Web Development,Iba Karachi,2026-08-30,Under Review
+Misha Raza,misha.raza49@example.com,0339294272,Cybersecurity,Iba Karachi,2026-07-06,Rejected
+Amna Butt,amna.butt50@example.com,0313950888,UI/UX Design,Sir Syed University,2026-05-13,Under Review
+Ahmed Abbasi,ahmed.abbasi51@example.com,0346323376,Cybersecurity,Habib University,2026-11-25,Rejected
+Noor Qureshi,noor.qureshi52@example.com,0338550917,AI/ML,Iba Karachi,2026-10-11,Rejected
+Usman Siddiqui,usman.siddiqui53@example.com,0332299954,AI/ML,Iba Karachi,,Selected
+Ahmed Hussain,ahmed.hussain54@example.com,0333563646,Data Science,Ned University,2026-08-15,Selected
+Ali Raza,ali.raza55@example.com,0337534336,UI/UX Design,University Of Karachi,2026-12-11,Selected
+Hamza Iqbal,hamza.iqbal56@example.com,0338030010,UI/UX Design,Iqra University,2026-11-21,Under Review
+Hira Butt,hira.butt57@example.com,0331486955,Cybersecurity,Szabist,2026-10-19,Selected
+Arham Shah,arham.shah58@example.com,0349961107,Web Development,Dha Suffa University,2026-09-29,Rejected
+Mahnoor Butt,mahnoor.butt59@example.com,0318746014,Data Science,University Of Karachi,2026-07-06,Under Review
+Sana Farooq,sana.farooq60@example.com,0335668371,Cybersecurity,Bahria University,2026-05-21,Under Review
+Usman Sheikh,usman.sheikh61@example.com,0301520596,Data Science,Iba Karachi,2026-06-05,Under Review
+Saad Malik,saad.malik62@example.com,0344656838,Cybersecurity,Bahria University,2026-11-13,Under Review
+Bilal Malik,bilal.malik63@example.com,0341430812,AI/ML,Habib University,2026-10-21,Selected
+Laiba Hussain,laiba.hussain64@example.com,0306059717,UI/UX Design,Ned University,2026-11-20,Under Review
+Taha Javed,taha.javed65@example.com,0309488613,AI/ML,University Of Karachi,2026-08-16,Under Review
+Mahnoor Abbasi,mahnoor.abbasi66@example.com,0318306261,Data Science,Iqra University,2026-10-14,Rejected
+Daniyal Siddiqui,not_provided_66@example.com,0325118725,Web Development,Bahria University,2026-08-24,Selected
+Ayesha Chaudhry,ayesha.chaudhry68@example.com,0324050766,Cybersecurity,Iba Karachi,2026-07-30,Selected
+Anaya Siddiqui,anaya.siddiqui69@example.com,0341170307,UI/UX Design,Iba Karachi,2026-05-22,Rejected
+Omar Hussain,omar.hussain70@example.com,0339234615,Cybersecurity,University Of Karachi,2026-05-24,Under Review
+Bilal Javed,bilal.javed71@example.com,0339907391,AI/ML,Dha Suffa University,2026-07-11,Selected
+Noor Siddiqui,noor.siddiqui72@example.com,0325217853,Data Science,Ned University,2026-11-01,Selected
+Omar Qureshi,omar.qureshi73@example.com,0314630331,Cybersecurity,Not Specified,2026-02-11,Rejected
+Eman Raza,eman.raza74@example.com,0324816534,AI/ML,Fast-Nuces,2026-07-17,Rejected
+Ali Ahmed,ali.ahmed75@example.com,0345901239,Data Science,Sir Syed University,2026-05-27,Under Review
+Saad Abbasi,saad.abbasi76@example.com,0324093109,Web Development,Bahria University,2026-08-31,Under Review
+Hassan Ahmed,hassan.ahmed77@example.com,0313503120,UI/UX Design,Bahria University,2026-05-22,Under Review
+Amna Mirza,amna.mirza78@example.com,0338427625,AI/ML,Not Specified,2026-08-18,Rejected
+Fahad Malik,fahad.malik79@example.com,0314540415,AI/ML,Ned University,2026-06-10,Under Review
+Ayesha Butt,ayesha.butt80@example.com,0338883823,AI/ML,University Of Karachi,2026-06-29,Rejected
